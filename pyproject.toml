@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "task-tracker"
+version = "0.1.0"
+author = [{name: "vineet", email:"code.vineetsingh@gmail.com"}]
+description = "Minimal Task Tracker API"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "0.95"
+uvicorn = {extras = ["standard], version = "^0.22"}
+sqlmodel = "^0.0.8"
+pytest = "^7.0"
+httpx = "^0.23"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0
